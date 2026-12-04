@@ -1,7 +1,7 @@
 # Курс по ROS
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/ROS_course_with-additions?sort=semver&color=blue)](https://github.com/kostyk348/ROS_course_with-additions/releases)
-[![License](https://img.shields.io/badge/license-CC0-1.0-green)](https://github.com/kostyk348/ROS_course_with-additions/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-CC0--1.0-green)](https://github.com/kostyk348/ROS_course_with-additions/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/ROS_course_with-additions?branch=main)](https://github.com/kostyk348/ROS_course_with-additions/commits/main)
 
 Наш небольшой, но полезный, курс по инструменту ROS!
